@@ -19,6 +19,7 @@
       "LinkPreviews": false,
       "TabGroups": false,
       "Locked": false
-    }
+    },
+    "CNSA2KeyAgreementEnabled": true
   }
 }
